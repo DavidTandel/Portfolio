@@ -1,75 +1,217 @@
-# React + TypeScript + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# David Tandel - Personal Portfolio
 
-Currently, two official plugins are available:
+A responsive personal developer portfolio built using **React.js, TypeScript, Vite, and CSS**. The portfolio showcases my professional background, technical skills, projects, education, and contact information through a clean dashboard-style interface.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Project Overview
 
-## React Compiler
+The portfolio features a modern dashboard-style layout with a fixed sidebar, minimal navigation bar, and six dedicated sections for presenting my professional and technical journey.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**Current Progress:** Build responsive portfolio with six sections.
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend development |
+| TypeScript | Type safety |
+| Vite | Development server and build tool |
+| React Router DOM | Page navigation |
+| Lucide React | UI icons |
+| React Icons | Social and brand icons |
+| Framer Motion | Page animations |
+| CSS3 | Styling and responsive layouts |
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 📂 Project Structure
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```text
+Portfolio/
+│
+├── public/
+│   └── David-Tandel-Resume.pdf
+│
+├── src/
+│   ├── assets/
+│   │
+│   ├── components/
+│   │   ├── Navbar.tsx
+│   │   ├── Sidebar.tsx
+│   │   ├── Layout.tsx
+│   │   └── SearchBar.tsx
+│   │
+│   ├── sections/
+│   │   ├── Home.tsx
+│   │   ├── About.tsx
+│   │   ├── Experience.tsx
+│   │   ├── Projects.tsx
+│   │   ├── Education.tsx
+│   │   └── Contact.tsx
+│   │
+│   ├── App.tsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.tsx
+│
+├── index.html
+├── package.json
+├── tsconfig.json
+├── vite.config.ts
+└── README.md
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+## 📌 Portfolio Sections
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### 1. Home
+- Professional introduction.
+- Software engineering profile.
+- Quick access to projects.
+- Resume download option.
+- GitHub and LinkedIn links.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### 2. About Me
+- Personal and professional introduction.
+- Technical skills and expertise.
+- Programming languages.
+- Frontend and backend technologies.
+- Embedded systems and IoT technologies.
 
+### 3. Experience
+- Professional experience.
+- Job responsibilities.
+- Technical contributions.
+- Employment timeline.
+
+### 4. Projects
+
+Showcase of technical projects, including:
+
+- **Coal Mine IoT Monitoring System:** Environmental monitoring using connected sensors and embedded systems.
+- **Digital Twin & Fleet Visualization:** Interactive 3D visualization with sensor integration and GPS positioning.
+- **Invoice OCR Application:** Invoice information extraction using OCR and AI/ML concepts.
+
+### 5. Education
+- Academic qualifications.
+- Certifications.
+- Research work.
+- Technical publications.
+
+### 6. Contact
+- Email contact information.
+- LinkedIn profile.
+- GitHub profile.
+- Contact form with email-based submission.
+
+## ✨ Features Implemented
+
+- Responsive dashboard-style portfolio layout.
+- Fixed dark-themed sidebar.
+- Six-section navigation.
+- Active navigation highlighting.
+- Minimal navbar with personal branding.
+- Search bar for navigating portfolio sections.
+- `Ctrl + K` keyboard shortcut for search.
+- Search result dropdown.
+- Mobile-responsive collapsible sidebar.
+- Smooth page transitions using Framer Motion.
+- Reusable React components.
+- Resume download link.
+- Social profile links.
+- Contact form with `mailto:` integration.
+
+## ⚙️ Installation and Setup
+
+### Prerequisites
+
+Make sure the following are installed:
+
+- Node.js (LTS version recommended).
+- npm.
+- Git.
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/DavidTandel/Portfolio.git
 ```
+
+### 2. Navigate to the Project Directory
+
+```bash
+cd Portfolio
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the Development Server
+
+```bash
+npm run dev
+```
+
+The application will be available at:
+
+```text
+http://localhost:5173
+```
+
+## 🏗️ Build for Production
+
+Generate the production build:
+
+```bash
+npm run build
+```
+
+Preview the production build locally:
+
+```bash
+npm run preview
+```
+
+## 🌐 Deployment
+
+The portfolio is intended to be deployed using **Vercel**.
+
+Deployment steps:
+
+1. Push the project to GitHub.
+2. Connect the GitHub repository to Vercel.
+3. Configure the build command as `npm run build`.
+4. Set the output directory as `dist`.
+5. Deploy the application.
+
+For React Router routes, configure an SPA rewrite so direct navigation to individual sections works correctly.
+
+## 📈 Development Roadmap
+
+Future improvements planned:
+
+- [ ] Add professional project screenshots.
+- [ ] Add detailed project descriptions and individual project pages.
+- [ ] Integrate GitHub API to display repositories.
+- [ ] Implement a functional contact form using an email service.
+- [ ] Add dark/light theme switching.
+- [ ] Improve search functionality to search project and skill content.
+- [ ] Add technical blog section.
+- [ ] Improve SEO and accessibility.
+- [ ] Add a custom domain.
+- [ ] Deploy the portfolio to Vercel.
+
+## 👨‍💻 Author
+
+**David Tandel**
+
+Software Engineer | Full-Stack Development | Embedded Systems | IoT
+
+- GitHub: [DavidTandel](https://github.com/DavidTandel)
+- LinkedIn: [LinkedIn Profile](https://www.linkedin.com/david-tandel)
+
+---
+
+⭐ If you find this project interesting, feel free to explore the repository and follow its development.
+
+**Project Status:** Initial portfolio structure and six sections implemented.

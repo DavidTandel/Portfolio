@@ -10,6 +10,7 @@ const searchItems = [
   { title: "Projects", description: "Technical projects and development", path: "/projects" },
   { title: "Education", description: "Education and publications", path: "/education" },
   { title: "Contact", description: "Get in touch", path: "/contact" },
+  { title: "Beyond the Code", description: "Extracurricular activities, theatre, leadership and interests", path: "/activities" },
 ];
 
 export default function SearchBar() {

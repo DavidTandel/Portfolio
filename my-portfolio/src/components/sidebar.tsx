@@ -1,4 +1,3 @@
-
 import { NavLink } from "react-router-dom";
 import {
   Home,
@@ -8,6 +7,7 @@ import {
   GraduationCap,
   Mail,
   X,
+  Sparkles,
   Terminal,
 } from "lucide-react";
 
@@ -23,14 +23,13 @@ const navigation = [
   { name: "Projects", path: "/projects", icon: Code2 },
   { name: "Education", path: "/education", icon: GraduationCap },
   { name: "Contact", path: "/contact", icon: Mail },
+  { name: "Beyond the Code", path: "/activities", icon: Sparkles },
 ];
 
 export default function Sidebar({ isOpen, onClose }: SidebarProps) {
   return (
     <>
-      {isOpen && (
-        <div className="sidebar-overlay" onClick={onClose} />
-      )}
+      {isOpen && <div className="sidebar-overlay" onClick={onClose} />}
 
       <aside className={`sidebar ${isOpen ? "sidebar-open" : ""}`}>
         <div className="sidebar-brand">

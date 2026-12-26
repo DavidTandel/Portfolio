@@ -6,6 +6,7 @@ import Experience from "./pages/experience";
 import Projects from "./pages/projects";
 import Education from "./pages/education";
 import Contact from "./pages/contacts";
+import Activities from "./pages/activities";
 
 import "./App.css";
 
@@ -20,6 +21,7 @@ function App() {
           <Route path="/projects" element={<Projects />} />
           <Route path="/education" element={<Education />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/activities" element={<Activities />} />
         </Route>
       </Routes>
     </BrowserRouter>

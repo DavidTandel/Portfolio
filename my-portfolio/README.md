@@ -1,13 +1,12 @@
-
 # David Tandel - Personal Portfolio
 
-A responsive personal developer portfolio built using **React.js, TypeScript, Vite, and CSS**. The portfolio showcases my professional background, technical skills, projects, education, and contact information through a clean dashboard-style interface.
+A responsive personal developer portfolio built using **React.js, TypeScript, Vite, and CSS**. The portfolio showcases my professional background, technical skills, projects, education, extracurricular activities, and contact information through a clean dashboard-style interface.
 
 ## 🚀 Project Overview
 
-The portfolio features a modern dashboard-style layout with a fixed sidebar, minimal navigation bar, and six dedicated sections for presenting my professional and technical journey.
+The portfolio features a modern dashboard-style layout with a fixed sidebar, minimal navigation bar, and seven dedicated sections for presenting my professional, technical, and extracurricular journey.
 
-**Current Progress:** Build responsive portfolio with six sections.
+**Current Progress:** Build responsive portfolio with seven sections.
 
 ## 🛠️ Tech Stack
 
@@ -45,6 +44,7 @@ Portfolio/
 │   │   ├── Experience.tsx
 │   │   ├── Projects.tsx
 │   │   ├── Education.tsx
+│   │   ├── Activities.tsx
 │   │   └── Contact.tsx
 │   │
 │   ├── App.tsx
@@ -95,7 +95,15 @@ Showcase of technical projects, including:
 - Research work.
 - Technical publications.
 
-### 6. Contact
+### 6. Activities – Beyond the Code
+- Theatre and performing arts with Khoj Theatre.
+- Teamwork and collaborative activities.
+- Creative problem-solving and innovation.
+- Writing and storytelling.
+- Learning and personal growth.
+- Community participation and engagement.
+
+### 7. Contact
 - Email contact information.
 - LinkedIn profile.
 - GitHub profile.
@@ -105,7 +113,7 @@ Showcase of technical projects, including:
 
 - Responsive dashboard-style portfolio layout.
 - Fixed dark-themed sidebar.
-- Six-section navigation.
+- Seven-section navigation.
 - Active navigation highlighting.
 - Minimal navbar with personal branding.
 - Search bar for navigating portfolio sections.
@@ -117,6 +125,9 @@ Showcase of technical projects, including:
 - Resume download link.
 - Social profile links.
 - Contact form with `mailto:` integration.
+- Dedicated extracurricular activities section.
+- Activity cards with Lucide React icons and descriptive tags.
+- Consistent card-based UI across portfolio sections.
 
 ## ⚙️ Installation and Setup
 
@@ -208,10 +219,10 @@ Future improvements planned:
 Software Engineer | Full-Stack Development | Embedded Systems | IoT
 
 - GitHub: [DavidTandel](https://github.com/DavidTandel)
-- LinkedIn: [LinkedIn Profile](https://www.linkedin.com/david-tandel)
+- LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/david-tandel)
 
 ---
 
 ⭐ If you find this project interesting, feel free to explore the repository and follow its development.
 
-**Project Status:** Initial portfolio structure and six sections implemented.
+**Project Status:** Initial portfolio structure and seven sections implemented.

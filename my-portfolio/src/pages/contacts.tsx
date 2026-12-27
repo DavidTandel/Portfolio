@@ -15,7 +15,7 @@ export default function Contact() {
   const handleSubmit = (e: SyntheticEvent<HTMLFormElement>) => {
     e.preventDefault();
 
-    const recipient = "your-email@example.com";
+    const recipient = "davidtandel2209@gmail.com";
     const subject = encodeURIComponent(form.subject);
     const body = encodeURIComponent(
       `Name: ${form.name}\nEmail: ${form.email}\n\n${form.message}`,
@@ -48,7 +48,7 @@ export default function Contact() {
             <Mail size={20} />
             <div>
               <strong>Email</strong>
-              <a href="mailto:your-email@example.com">your-email@example.com</a>
+              <a href="mailto:davidtandel2209@gmail.com">davidtandel2209@gmail.com</a>
             </div>
           </div>
 
@@ -69,7 +69,7 @@ export default function Contact() {
               <FaGithub size={20} />
             </a>
             <a
-              href="https://www.linkedin.com/"
+              href="https://www.linkedin.com/in/david-tandel"
               target="_blank"
               rel="noreferrer"
             >

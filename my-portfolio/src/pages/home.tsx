@@ -36,7 +36,7 @@ export default function Home() {
           </Link>
 
           <a
-            href="/David-Tandel-Resume.pdf"
+            href="/src/assets/David_Full_Stack.pdf"
             download
             className="btn btn-outline"
           >
@@ -52,7 +52,7 @@ export default function Home() {
           >
             <FaGithub size={20} /> GitHub
           </a>
-          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">
+          <a href="https://www.linkedin.com/in/david-tandel" target="_blank" rel="noreferrer">
             <FaLinkedin size={20} /> LinkedIn
           </a>
         </div>

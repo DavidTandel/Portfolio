@@ -9,10 +9,10 @@ import {
 
 const education = [
   {
-    degree: "[Your Degree]",
-    institution: "[Your University / College]",
-    duration: "[Start Year] – [End Year]",
-    description: "[Add your specialization or academic details]",
+    degree: "Bachelor of Technology",
+    institution: "Dhirubhai Ambani Institute of Information and Communication Technology (DA-IICT), Gandhinagar, India",
+    duration: "2021 – 2025",
+    description: "Information and Communication Technology (ICT)",
   },
 ];
 
@@ -21,16 +21,19 @@ const publications = [
     title:
       "Towards a Sustainable Industrial Metaverse: A Digital Twin Framework for Mining and Energy Infrastructure with AR/VR Interfaces",
     event: "IEEE Future Networks World Forum (FNWF)",
+    href:"https://ieeexplore.ieee.org/abstract/document/11317308"
   },
   {
     title:
       "A Robust IoT Architecture for Real-Time Battery and Environmental Monitoring in Coal-Mine Infrastructure",
-    event: "APSCON",
+    event: "APSCON 2026",
+    href:"https://ieeexplore.ieee.org/abstract/document/11497958"
   },
   {
     title:
       "Towards a Digital Twin of HEMM Fleet Operations: A Sensor-System Prototype and Simulation Framework for Monitoring in Open-Pit Coal Mines",
-    event: "Research Publication",
+    event: "APSCON 2026",
+    href:"https://ieeexplore.ieee.org/abstract/document/11496783"
   },
 ];
 
@@ -86,7 +89,14 @@ export default function Education() {
             <span className="muted-text">
               Publication details and links can be added here.
             </span>
-            <ExternalLink size={16} />
+            <a
+              href={publication.href}
+              target="_blank"
+              rel="noreferrer"
+              className="btn btn-secondary"
+            >
+              View Publication <ExternalLink size={16} />
+            </a>
           </div>
         ))}
       </div>

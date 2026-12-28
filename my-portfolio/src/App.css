@@ -1154,3 +1154,140 @@
   margin-top: -8px;
   margin-bottom: 14px;
 }
+
+
+/* Main Hero Layout */
+.hero-main {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  align-items: center;
+  gap: 50px;
+  margin-bottom: 55px;
+}
+
+/* Profile Section */
+.hero-profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.profile-image-wrapper {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  padding: 7px;
+  background: linear-gradient(
+    135deg,
+    #6366f1,
+    #a855f7,
+    #06b6d4
+  );
+  box-shadow: 0 15px 45px rgba(99, 102, 241, 0.2);
+  overflow: hidden;
+}
+
+.profile-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  border: 4px solid var(--background, #ffffff);
+}
+
+.profile-caption {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 14px;
+  font-weight: 500;
+  opacity: 0.8;
+}
+
+.profile-caption .availability-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .hero-main {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .hero-profile {
+    grid-row: 1;
+  }
+
+  .profile-image-wrapper {
+    width: 230px;
+    height: 230px;
+  }
+}
+
+@media (max-width: 600px) {
+  .profile-image-wrapper {
+    width: 190px;
+    height: 190px;
+  }
+
+  .hero-main {
+    gap: 30px;
+  }
+}
+
+/* AI/ML Interest Section */
+
+.ai-interest-card {
+  margin-bottom: 25px;
+}
+
+.ai-interest-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.ai-interest-heading svg {
+  color: #8b5cf6;
+}
+
+.ai-interest-card > p {
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+/* Focus Areas */
+
+.focus-grid .skill-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.focus-grid .skill-card > svg {
+  color: #8b5cf6;
+}
+
+.focus-grid .skill-card h3 {
+  margin: 0;
+}
+
+.focus-grid .skill-card p {
+  line-height: 1.7;
+  margin: 0;
+  opacity: 0.8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .focus-grid {
+    grid-template-columns: 1fr;
+  }
+}

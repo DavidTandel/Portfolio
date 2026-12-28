@@ -1,7 +1,15 @@
+
 import { motion } from "framer-motion";
-import { ArrowDown, Download, Code2, Cpu, Brain } from "lucide-react";
+import {
+  ArrowDown,
+  Download,
+  Code2,
+  Cpu,
+  Brain,
+} from "lucide-react";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { Link } from "react-router-dom";
+import profileImage from "../assets/profile.jpeg";
 
 export default function Home() {
   return (
@@ -11,53 +19,86 @@ export default function Home() {
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.4 }}
     >
-      <div className="hero-content">
-        <span className="eyebrow">
-          <span className="availability-dot" />
-          SOFTWARE ENGINEER
-        </span>
+      <div className="hero-main">
 
-        <h1>
-          Hello, I'm <span className="gradient-text">David Tandel.</span>
-        </h1>
+        {/* Left: Introduction */}
+        <div className="hero-content">
+          <span className="eyebrow">
+            <span className="availability-dot" />
+            SOFTWARE ENGINEER
+          </span>
 
-        <h2>
-          I build software, intelligent applications and connected systems.
-        </h2>
+          <h1>
+            Hello, I'm{" "}
+            <span className="gradient-text">David Tandel.</span>
+          </h1>
 
-        <p className="hero-description">
-          Passionate about developing practical technology solutions through
-          software engineering, embedded systems, IoT and emerging technologies.
-        </p>
+          <h2>
+            I build software, intelligent applications and connected systems.
+          </h2>
 
-        <div className="hero-buttons">
-          <Link to="/projects" className="btn btn-primary">
-            Explore Projects <ArrowDown size={17} />
-          </Link>
+          <p className="hero-description">
+            Passionate about developing practical technology solutions through
+            software engineering, embedded systems, IoT and emerging technologies.
+          </p>
 
-          <a
-            href="/src/assets/David_Full_Stack.pdf"
-            download
-            className="btn btn-outline"
-          >
-            <Download size={17} /> Download Resume
-          </a>
+          <div className="hero-buttons">
+            <Link to="/projects" className="btn btn-primary">
+              Explore Projects <ArrowDown size={17} />
+            </Link>
+
+            <a
+              href="/David_Full_Stack_Final.pdf"
+              download
+              className="btn btn-outline"
+            >
+              <Download size={17} /> Download Resume
+            </a>
+          </div>
+
+          <div className="social-links">
+            <a
+              href="https://github.com/DavidTandel"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <FaGithub size={20} /> GitHub
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/david-tandel"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <FaLinkedin size={20} /> LinkedIn
+            </a>
+          </div>
         </div>
 
-        <div className="social-links">
-          <a
-            href="https://github.com/DavidTandel"
-            target="_blank"
-            rel="noreferrer"
-          >
-            <FaGithub size={20} /> GitHub
-          </a>
-          <a href="https://www.linkedin.com/in/david-tandel" target="_blank" rel="noreferrer">
-            <FaLinkedin size={20} /> LinkedIn
-          </a>
-        </div>
+        {/* Right: Profile Picture */}
+        <motion.div
+          className="hero-profile"
+          initial={{ opacity: 0, scale: 0.85 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 0.6, delay: 0.2 }}
+        >
+          <div className="profile-image-wrapper">
+            <img
+              src={profileImage}
+              alt="David Tandel - Software Engineer"
+              className="profile-image"
+            />
+          </div>
+
+          <div className="profile-caption">
+            <span className="availability-dot" />
+            Building & Creating
+          </div>
+        </motion.div>
+
       </div>
 
+      {/* Expertise Cards */}
       <div className="hero-cards">
         <div className="hero-card">
           <Code2 size={26} />
@@ -77,6 +118,7 @@ export default function Home() {
           <p>Exploring intelligent and innovative systems.</p>
         </div>
       </div>
+
     </motion.section>
   );
 }

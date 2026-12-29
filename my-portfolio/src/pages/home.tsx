@@ -48,7 +48,7 @@ export default function Home() {
             </Link>
 
             <a
-              href="/David_Full_Stack_Final.pdf"
+              href="/src/assets/David_Full_Stack_Final.pdf"
               download
               className="btn btn-outline"
             >

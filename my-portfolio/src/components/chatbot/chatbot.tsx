@@ -36,7 +36,7 @@ export default function Chatbot() {
 
     try {
       const response = await fetch(
-        "http://localhost:5000/api/chat",
+       import.meta.env.CHATBOT_API_KEY || "http://localhost:5000/api/chat",
         {
           method: "POST",
           headers: {

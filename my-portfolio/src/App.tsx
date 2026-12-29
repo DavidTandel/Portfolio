@@ -7,6 +7,7 @@ import Projects from "./pages/projects";
 import Education from "./pages/education";
 import Contact from "./pages/contacts";
 import Activities from "./pages/activities";
+import Chatbot from "./components/chatbot/chatbot";
 
 import "./App.css";
 
@@ -24,6 +25,7 @@ function App() {
           <Route path="/activities" element={<Activities />} />
         </Route>
       </Routes>
+      <Chatbot />
     </BrowserRouter>
   );
 }

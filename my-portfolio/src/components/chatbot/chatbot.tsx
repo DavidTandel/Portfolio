@@ -1,7 +1,7 @@
 
 import { useState } from "react";
 import { MessageCircle, X, Send, Bot } from "lucide-react";
-import "./Chatbot.css";
+import "./chatbot.css";
 
 interface Message {
   role: "user" | "assistant";

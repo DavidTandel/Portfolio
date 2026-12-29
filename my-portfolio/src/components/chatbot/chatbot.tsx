@@ -2,6 +2,7 @@
 import { useState } from "react";
 import { MessageCircle, X, Send, Bot } from "lucide-react";
 import "./chatbot.css";
+const API_URL = import.meta.env.VITE_API_URL;
 
 interface Message {
   role: "user" | "assistant";
@@ -35,9 +36,7 @@ export default function Chatbot() {
     setLoading(true);
 
     try {
-      const response = await fetch(
-       import.meta.env.CHATBOT_API_KEY || "http://localhost:5000/api/chat",
-        {
+      const response = await fetch(`${API_URL}/api/chat`,{
           method: "POST",
           headers: {
             "Content-Type": "application/json"

@@ -10,6 +10,7 @@ import {
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { Link } from "react-router-dom";
 import profileImage from "../assets/profile.jpeg";
+import resume from "../assets/David_Full_Stack_Final.pdf";
 
 export default function Home() {
   return (
@@ -48,7 +49,7 @@ export default function Home() {
             </Link>
 
             <a
-              href="/src/assets/David_Full_Stack_Final.pdf"
+              href={resume}
               download
               className="btn btn-outline"
             >

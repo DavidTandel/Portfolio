@@ -2,7 +2,7 @@
 import { useState } from "react";
 import { Outlet } from "react-router-dom";
 import Sidebar from "./sidebar";
-import Navbar from "./navbar";
+// import Navbar from "./navbar";
 
 export default function Layout() {
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
@@ -15,7 +15,7 @@ export default function Layout() {
       />
 
       <div className="main-wrapper">
-        <Navbar onMenuClick={() => setIsSidebarOpen(true)} />
+        {/* <Navbar onMenuClick={() => setIsSidebarOpen(true)} /> */}
 
         <main className="main-content">
           <Outlet />

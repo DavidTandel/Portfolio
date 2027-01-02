@@ -1,6 +1,6 @@
 
 import { Menu } from "lucide-react";
-import SearchBar from "./searchbar";
+// import SearchBar from "./searchbar";
 
 interface NavbarProps {
   onMenuClick: () => void;
@@ -19,7 +19,7 @@ export default function Navbar({ onMenuClick }: NavbarProps) {
 
       <h2 className="navbar-name">David Tandel</h2>
 
-      <SearchBar />
+      {/* <SearchBar /> */}
     </header>
   );
 }

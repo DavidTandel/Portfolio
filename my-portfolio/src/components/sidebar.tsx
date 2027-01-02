@@ -36,8 +36,7 @@ export default function Sidebar({ isOpen, onClose }: SidebarProps) {
           <div className="brand-icon">
             <Terminal size={22} />
           </div>
-          <span>David Tandel
-          </span>
+          <span>My Portfolio</span>
           <button className="sidebar-close" onClick={onClose}>
             <X size={20} />
           </button>

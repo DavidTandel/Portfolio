@@ -1,36 +1,38 @@
+
 import { motion } from "framer-motion";
-import { ExternalLink, Cpu, Box, FileText } from "lucide-react";
-import { FaGithub} from "react-icons/fa";
+import { ExternalLink, ShoppingCart, TrendingUp } from "lucide-react";
+import { FaGithub } from "react-icons/fa";
 
 const projects = [
   {
-    title: "Coal Mine IoT Monitoring System",
-    category: "Embedded Systems / IoT",
+    title: "E-Commerce Web Application",
+    category: "Full Stack Development",
     description:
-      "An IoT-based monitoring prototype integrating environmental sensors to collect temperature, humidity, pressure and gas-related data.",
-    technologies: ["Arduino", "C++", "IoT", "Sensors", "Node.js"],
-    icon: Cpu,
-    github: "https://github.com/DavidTandel",
-    demo: "",
+      "A full-stack e-commerce application featuring product browsing, shopping cart functionality, user interactions, and an integrated backend for managing e-commerce operations.",
+    technologies: [
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "JavaScript",
+      "MongoDB",
+    ],
+    icon: ShoppingCart,
+    github: "https://github.com/DavidTandel/Codsoft-Level3_task1",
+    demo: "https://drive.google.com/file/d/1u4_yEM0WtLEu0Lppmfl-4hcQsYfqH1pA/view?usp=sharing",
   },
   {
-    title: "Digital Twin & Fleet Visualization",
-    category: "3D Visualization / IoT",
+    title: "Stock Prediction of Apple",
+    category: "Machine Learning / Data Science",
     description:
-      "An interactive 3D visualization concept for monitoring equipment orientation, sensor information and GPS-based positioning.",
-    technologies: ["React", "Three.js", "Arduino", "MPU6050", "GPS"],
-    icon: Box,
-    github: "https://github.com/DavidTandel",
-    demo: "",
-  },
-  {
-    title: "Invoice OCR Application",
-    category: "AI / Full Stack",
-    description:
-      "An invoice extraction application concept focused on extracting structured information from multilingual printed and handwritten bills.",
-    technologies: ["React", "Python", "OCR", "MongoDB", "AI/ML"],
-    icon: FileText,
-    github: "https://github.com/DavidTandel",
+      "A stock market prediction project focused on analyzing historical Apple (AAPL) stock data and exploring machine learning techniques to forecast stock price trends.",
+    technologies: [
+      "Python",
+      "Machine Learning",
+      "Data Analysis",
+      "Stock Market",
+    ],
+    icon: TrendingUp,
+    github: "https://github.com/DavidTandel/Stock-Prediction",
     demo: "",
   },
 ];
@@ -53,12 +55,18 @@ export default function Projects() {
           const Icon = project.icon;
 
           return (
-            <article className="content-card project-card" key={project.title}>
+            <article
+              className="content-card project-card"
+              key={project.title}
+            >
               <div className="project-icon">
                 <Icon size={28} />
               </div>
 
-              <span className="project-category">{project.category}</span>
+              <span className="project-category">
+                {project.category}
+              </span>
+
               <h2>{project.title}</h2>
               <p>{project.description}</p>
 
@@ -71,12 +79,20 @@ export default function Projects() {
               </div>
 
               <div className="project-links">
-                <a href={project.github} target="_blank" rel="noreferrer">
+                <a
+                  href={project.github}
+                  target="_blank"
+                  rel="noreferrer"
+                >
                   <FaGithub size={17} /> GitHub
                 </a>
 
                 {project.demo && (
-                  <a href={project.demo} target="_blank" rel="noreferrer">
+                  <a
+                    href={project.demo}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
                     <ExternalLink size={17} /> Live Demo
                   </a>
                 )}

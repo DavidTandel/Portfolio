@@ -10,7 +10,7 @@ import {
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { Link } from "react-router-dom";
 import profileImage from "../assets/profile.jpeg";
-import resume from "../assets/David_Full_Stack_Final.pdf";
+import resume from "../assets/David_Tandel.pdf";
 
 export default function Home() {
   return (
